@@ -1,5 +1,5 @@
 def main():
-    print("Hello from network-security-system-mlops-project!")
+    print("Hello from Network-Security-MLOps-System!")
 
 
 if __name__ == "__main__":
