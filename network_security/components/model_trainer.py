@@ -30,8 +30,8 @@ from network_security.utils.ml_utils.metric.classification_metric import (
 from network_security.utils.ml_utils.model.estimator import NetworkModel
 
 dagshub.init(
-    repo_owner="GoJo-Rika",
-    repo_name="Network-Security-System-MLOps-Project",
+    repo_owner="Taniiie",
+    repo_name="Network-Security-MLOps-System",
     mlflow=True,
 )
 
